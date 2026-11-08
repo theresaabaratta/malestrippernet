@@ -3,79 +3,73 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Male Stripper | MaleStripper.net</title>
-<meta name="description" content="Find a male stripper by city. Independent male strippers for hire in Boston, Charleston, Jacksonville, Miami, New Orleans, Buffalo and Toronto. Call the dancer direct to book.">
-<link rel="canonical" href="https://malestripper.net/">
-<meta property="og:title" content="Male Stripper | MaleStripper.net">
-<meta property="og:description" content="Independent male strippers for hire, listed by city. Book the dancer direct.">
-<meta property="og:url" content="https://malestripper.net/">
+<title>Male Stripper | Hire Male Strippers | MaleStripper.net</title>
+<meta name="description" content="Hire a male stripper for your bachelorette, birthday or girls' night. Private male strippers who come to your rental, hotel or party bus. $200, up to 90 minutes.">
+<link rel="canonical" href="https://malestripper.net">
+<meta property="og:title" content="Male Stripper | Hire Male Strippers">
+<meta property="og:description" content="Private male strippers for bachelorettes, birthdays and girls' nights. Book the dancer direct.">
+<meta property="og:url" content="https://malestripper.net">
 <meta property="og:type" content="website">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root { --ink:#0f0f12; --panel:#18181d; --line:#2a2a31; --gold:#d4a24c; --text:#e9e7e2; --muted:#a3a09a; }
   body { background:var(--ink); color:var(--text); font-family:'Inter',sans-serif; }
-  h1,h2,h3,.navbar-brand { font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:.5px; }
+  h1,h2,h3,.navbar-brand,.eyebrow { font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:.5px; }
   a { color:var(--gold); }
   .navbar { background:#0a0a0c; border-bottom:1px solid var(--line); }
   .navbar-brand { color:var(--text)!important; font-weight:700; }
   .navbar-brand span { color:var(--gold); }
   .nav-link { color:var(--muted)!important; } .nav-link:hover,.nav-link.active { color:var(--gold)!important; }
-  .hero { padding:72px 0 48px; border-bottom:1px solid var(--line); background:radial-gradient(ellipse at top, #22201a 0%, var(--ink) 70%); }
-  .hero h1 { font-size:clamp(2rem,5vw,3.4rem); font-weight:700; }
-  .hero p { color:var(--muted); max-width:720px; font-size:1.1rem; }
-  .city-jump a { display:inline-block; margin:4px; padding:6px 14px; border:1px solid var(--line); border-radius:50px; color:var(--text); text-decoration:none; font-size:.9rem; }
-  .city-jump a:hover { border-color:var(--gold); color:var(--gold); }
-  .intro p { color:var(--muted); font-size:1.05rem; max-width:820px; }
-  .city-section { padding:48px 0; border-bottom:1px solid var(--line); scroll-margin-top:70px; }
-  .city-section h2 { font-size:1.9rem; margin-bottom:14px; }
-  .city-copy p { color:var(--muted); font-size:1rem; line-height:1.7; }
-  .dancer-card { background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; height:100%; display:flex; flex-direction:column; }
-  .dancer-card:hover { border-color:var(--gold); }
-  .photo-slot { width:300px; height:300px; max-width:100%; margin:18px auto 0; border-radius:8px; overflow:hidden; background:#222228 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="%23444"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5C21 16.5 17 14 12 14z"/></svg>') center/80px no-repeat; }
+  .eyebrow { color:var(--gold); font-size:.95rem; letter-spacing:2px; }
+  .hero { padding:80px 0 56px; border-bottom:1px solid var(--line); background:radial-gradient(ellipse at top, #22201a 0%, var(--ink) 70%); }
+  .hero h1 { font-size:clamp(2.2rem,6vw,4rem); font-weight:700; line-height:1.05; }
+  .hero p { color:var(--muted); max-width:640px; font-size:1.1rem; }
+  .photo-slot { width:100%; max-width:380px; aspect-ratio:3/4; margin:0 auto; border-radius:10px; overflow:hidden; border:1px solid var(--line); background:#222228 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="%23444"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5C21 16.5 17 14 12 14z"/></svg>') center/90px no-repeat; }
   .photo-slot img { width:100%; height:100%; object-fit:cover; display:block; }
-  .dancer-body { padding:18px; flex:1; display:flex; flex-direction:column; }
-  .dancer-loc { color:var(--gold); font-size:.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; }
-  .dancer-name { font-size:1.35rem; margin:4px 0 12px; }
-  .dancer-phone { font-size:1.1rem; font-weight:600; color:var(--text); text-decoration:none; }
   .btn-gold { background:var(--gold); color:#111; font-weight:600; border:none; }
   .btn-gold:hover { background:#e6b765; color:#111; }
   .btn-outline-gold { border:1px solid var(--gold); color:var(--gold); font-weight:600; }
   .btn-outline-gold:hover { background:var(--gold); color:#111; }
-  .info-band { background:var(--panel); border-bottom:1px solid var(--line); }
-  .info-band h3 { font-size:1.15rem; color:var(--gold); }
-  .info-band p { color:var(--muted); margin:0; }
+  section.block { padding:56px 0; border-bottom:1px solid var(--line); }
+  section.block h2 { font-size:clamp(1.6rem,3.5vw,2.2rem); margin-bottom:18px; }
+  .copy p { color:var(--muted); font-size:1.03rem; line-height:1.75; max-width:820px; }
+  .steps { counter-reset:step; list-style:none; padding:0; max-width:820px; }
+  .steps li { counter-increment:step; position:relative; padding:0 0 20px 56px; color:var(--muted); line-height:1.7; }
+  .steps li::before { content:counter(step); position:absolute; left:0; top:0; width:38px; height:38px; border-radius:50%; background:var(--gold); color:#111; font-family:'Oswald',sans-serif; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .steps li strong { color:var(--text); }
+  .theme-card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:22px; height:100%; }
+  .theme-card:hover { border-color:var(--gold); }
+  .theme-card .num { font-family:'Oswald',sans-serif; color:var(--gold); font-size:.9rem; letter-spacing:2px; }
+  .theme-card h3 { font-size:1.25rem; margin:6px 0 10px; }
+  .theme-card p { color:var(--muted); margin:0; font-size:.97rem; }
+  .occasion { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:26px 18px; text-align:center; height:100%; }
+  .occasion h3 { font-size:1.2rem; margin:0; }
+  .facts { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:24px; }
+  .facts dt { color:var(--gold); font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:1px; font-weight:500; font-size:.9rem; }
+  .facts dd { color:var(--text); margin-bottom:14px; }
+  .cta-band { background:linear-gradient(90deg,#1d1a12,#18181d); border-bottom:1px solid var(--line); padding:48px 0; }
+  .cta-band h2 { font-size:clamp(1.6rem,4vw,2.4rem); margin:0; }
   footer { border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
   footer a { color:var(--muted); }
-  .footer-cities a { margin-right:12px; white-space:nowrap; }
 </style>
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@graph":[
     {
-      "@type":"WebSite",
-      "name":"MaleStripper.net",
-      "url":"https://malestripper.net/"
+      "@type":"WebPage",
+      "name":"Male Stripper",
+      "url":"https://malestripper.net.html",
+      "description":"Hire a male stripper for bachelorette parties, birthdays and girls' nights.",
+      "isPartOf":{"@type":"WebSite","name":"MaleStripper.net","url":"https://malestripper.net/"}
     },
     {
-      "@type":"CollectionPage",
+      "@type":"Service",
       "name":"Male Stripper",
-      "url":"https://malestripper.net/",
-      "description":"Independent male strippers for hire, listed by city.",
-      "mainEntity":{
-        "@type":"ItemList",
-        "name":"Male Strippers by City",
-        "itemListElement":[
-          {"@type":"ListItem","position":1,"name":"Boston Male Stripper - Silver Fox","url":"https://malestripper.net/#boston-ma"},
-          {"@type":"ListItem","position":2,"name":"Charleston Male Stripper - Michael At Your Place","url":"https://malestripper.net/#charleston-sc"},
-          {"@type":"ListItem","position":3,"name":"Jacksonville Male Stripper - Tony Starr","url":"https://malestripper.net/#jacksonville-fl"},
-          {"@type":"ListItem","position":4,"name":"Miami Male Stripper - Travis","url":"https://malestripper.net/#miami-fl"},
-          {"@type":"ListItem","position":5,"name":"New Orleans Male Stripper - Beast Mode","url":"https://malestripper.net/#new-orleans-la"},
-          {"@type":"ListItem","position":6,"name":"Buffalo Male Stripper - Bailey","url":"https://malestripper.net/#buffalo-ny"},
-          {"@type":"ListItem","position":7,"name":"Toronto Male Stripper - Hard Body Dancer","url":"https://malestripper.net/#toronto-on"}
-        ]
-      }
+      "serviceType":"Private male exotic dancer",
+      "provider":{"@type":"Person","name":"Michael At Your Place"},
+      "offers":{"@type":"Offer","price":"200","priceCurrency":"USD"}
     }
   ]
 }
@@ -89,9 +83,10 @@
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="nav">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="tel:+18436088007">(843) 608-8007</a></li>
       </ul>
     </div>
   </div>
@@ -99,287 +94,118 @@
 
 <header class="hero">
   <div class="container">
-    <h1>Male Stripper</h1>
-    <p>Independent male strippers for hire, listed city by city. Every dancer here runs his own bookings — pick your city, call him directly and lock in your date. No agency, no dispatcher, no middleman.</p>
-    <div class="city-jump mt-4">
-      <a href="#boston-ma">Boston, MA</a>
-      <a href="#charleston-sc">Charleston, SC</a>
-      <a href="#jacksonville-fl">Jacksonville, FL</a>
-      <a href="#miami-fl">Miami, FL</a>
-      <a href="#new-orleans-la">New Orleans, LA</a>
-      <a href="#buffalo-ny">Buffalo, NY</a>
-      <a href="#toronto-on">Toronto, ON</a>
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-7">
+        <div class="eyebrow mb-2">Private Parties &amp; Events</div>
+        <h1>Male Stripper</h1>
+        <p class="mt-3">Hire a male stripper who comes straight to your rental, hotel suite or party house. One dancer, one phone number, no dispatcher guessing who shows up at your door.</p>
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <a class="btn btn-gold btn-lg" href="tel:+18436088007">Call (843) 608-8007</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="photo-slot"><img src="/images/michael-charleston.png" alt="Michael At Your Place, male stripper" width="380" height="507" onerror="this.remove()"></div>
+      </div>
     </div>
   </div>
 </header>
 
 <main>
 
-  <section class="intro py-5 border-bottom" style="border-color:var(--line)!important;">
-    <div class="container">
-      <p>Search for a male stripper and most results are national agencies that take your deposit and send whoever is free that night. This site works the other way. Each listing is a local dancer with his own site and his own phone, so you know exactly who is showing up to the bachelorette, birthday or girls' night. Cities currently covered run from <a href="#boston-ma">Boston</a> and <a href="#buffalo-ny">Buffalo</a> down the East Coast to <a href="#charleston-sc">Charleston</a>, <a href="#jacksonville-fl">Jacksonville</a> and <a href="#miami-fl">Miami</a>, across to <a href="#new-orleans-la">New Orleans</a> and up into Canada with <a href="#toronto-on">Toronto</a>. Rates, travel fees and deposits are set by each performer, so confirm the details when you call.</p>
+  <section class="block">
+    <div class="container copy">
+      <div class="eyebrow mb-2">Your Place, Your Party</div>
+      <h2>Private Male Strippers</h2>
+      <p>Most searches for male strippers lead to national booking lines that take a deposit and assign whichever performer happens to be free that night. The better route is to hire male strippers who run their own calendars and answer their own phones. Michael At Your Place brings the show to you, whether your group is in a rental house, a hotel suite, a condo or a beach place.</p>
+      <p>Shows run up to 90 minutes for $200, and you can book a daytime brunch set or a late-night show after dinner. Payment happens when he arrives, by cash, Venmo or Cash App, so there's no online deposit to chase down. Girls' trips change plans constantly, which is why last-minute dates are welcome. Every show takes place somewhere private: a rental, a residence, a hotel room or a party bus, never a bar or public space.</p>
     </div>
   </section>
 
-  <!-- BOSTON -->
-  <section class="city-section" id="boston-ma">
+  <section class="block">
     <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>Boston Male Stripper</h2>
-          <p><a href="https://silverfoxmalestripper.com/" target="_blank" rel="noopener">Silver Fox</a> is a Boston-based dancer who books private shows across Massachusetts and the rest of New England. Bachelorette groups renting in the Back Bay, South End or Seaport can book him for a hotel suite or Airbnb, and he travels out to Worcester, Cape Cod, Providence, Manchester and Portland for weekend parties.</p>
-          <p>He works with a small team, so larger groups can ask about booking more than one entertainer. Call <a href="tel:+16175802624">(617) 580-2624</a> or visit the <a href="https://silverfoxmalestripper.com/" target="_blank" rel="noopener">Silver Fox Boston male stripper site</a> to check dates.</p>
+      <div class="row g-5">
+        <div class="col-lg-7 copy">
+          <div class="eyebrow mb-2">Booking Made Simple</div>
+          <h2>How to Hire a Male Stripper</h2>
+          <ol class="steps mt-4">
+            <li><strong>Pick a date and time.</strong> Brunch shows and late-night sets are both available. Spring and fall weekends book up first, so call early if your date falls then.</li>
+            <li><strong>Call or text (843) 608-8007.</strong> Share the date, start time, where you're staying and roughly how many guests will be there.</li>
+            <li><strong>Mention the guest of honor.</strong> Tell him whose party it is and the vibe your group wants, from playful and teasing to full-on wild.</li>
+            <li><strong>Get the arrival text.</strong> On the day of the party he reaches out before he heads over, so the bride can be set up for the surprise.</li>
+            <li><strong>Pay on arrival.</strong> $200 for up to 90 minutes, paid by cash, Venmo or Cash App when he gets there.</li>
+          </ol>
         </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/silver-fox-boston.png" alt="Silver Fox, male stripper in Boston, MA" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">Boston, MA</div>
-              <h3 class="dancer-name">Silver Fox</h3>
-              <a class="dancer-phone mb-3" href="tel:+16175802624">(617) 580-2624</a>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="tel:+16175802624">Call</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://silverfoxmalestripper.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
+        <div class="col-lg-5">
+          <dl class="facts mb-0">
+            <dt>Performer</dt><dd>Male Stripper - Michael</dd>
+            <dt>Rate</dt><dd>$200</dd>
+            <dt>Show Length</dt><dd>Up to 90 minutes</dd>
+            <dt>Payment</dt><dd>Cash, Venmo or Cash App on arrival</dd>
+            <dt>Times</dt><dd>Brunch or late night, last-minute welcome</dd>
+            <dt>Phone</dt><dd><a href="tel:+18436088007">(843) 608-8007</a></dd>
+          </dl>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CHARLESTON -->
-  <section class="city-section" id="charleston-sc">
+  <section class="block">
     <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>Charleston Male Stripper</h2>
-          <p><a href="https://michaelatyourplace.com/" target="_blank" rel="noopener">Michael At Your Place</a> is a Charleston, South Carolina dancer who brings the show to your rental, whether that is a downtown house off King Street or a beach place in Mount Pleasant, Folly Beach or Isle of Palms. He books both brunch shows and late-night sets.</p>
-          <p>Charleston is one of the top bachelorette destinations in the Southeast, and plans change fast on a girls' trip, so last-minute bookings are welcome. Call <a href="tel:+18433609438">(843) 360-9438</a> or visit the <a href="https://michaelatyourplace.com/" target="_blank" rel="noopener">Charleston male stripper site</a>.</p>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/michael-charleston.png" alt="Michael At Your Place, male stripper in Charleston, SC" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">Charleston, SC</div>
-              <h3 class="dancer-name">Michael At Your Place</h3>
-              <a class="dancer-phone mb-3" href="tel:+18433609438">(843) 360-9438</a>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="tel:+18433609438">Call</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://michaelatyourplace.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
-        </div>
+      <div class="copy">
+        <div class="eyebrow mb-2">Set the Scene</div>
+        <h2>Popular Party Themes</h2>
+        <p>Plenty of groups like to build the night around a character. These are the themes bachelorette parties ask for most. Bring up your idea when you call and check what he can pull off for your date.</p>
+      </div>
+      <div class="row g-4 mt-1">
+        <div class="col-md-6 col-lg-4"><div class="theme-card"><div class="num">01</div><h3>The Bad Boy</h3><p>Leather, attitude and zero patience for small talk. The go-to when the bride swears she wants nothing too crazy.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="theme-card"><div class="num">02</div><h3>The Officer</h3><p>Somebody in the group has been breaking the rules all weekend. The surprise "noise complaint" at the door never misses.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="theme-card"><div class="num">03</div><h3>The Firefighter</h3><p>Turnout gear, suspenders and a rescue the bride didn't see coming. A classic for a reason.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="theme-card"><div class="num">04</div><h3>The Sailor</h3><p>Dress whites go on at the door, and they don't stay on for long.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="theme-card"><div class="num">05</div><h3>The Cowboy</h3><p>Boots and a hat for the Southern bride who wants a little country in her bachelorette.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="theme-card"><div class="num">06</div><h3>The Butler</h3><p>A tamer option for mixed crowds. He serves drinks, keeps glasses full and turns up the heat only as far as you want.</p></div></div>
       </div>
     </div>
   </section>
 
-  <!-- JACKSONVILLE -->
-  <section class="city-section" id="jacksonville-fl">
+  <section class="block">
     <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>Jacksonville Male Stripper</h2>
-          <p><a href="https://tonystarrmalestripper.com/" target="_blank" rel="noopener">Tony Starr</a> is an independent entertainer based in Jacksonville, Florida. He covers the beaches, Riverside and San Marco, and travels to St. Augustine, Ponte Vedra and Orange Park, with shows booked as far south as Daytona Beach.</p>
-          <p>Northeast Florida bachelorette weekends often split between Jax Beach and St. Augustine, and Tony books both. Reach him at <a href="tel:+13213457792">(321) 345-7792</a> or through the <a href="https://tonystarrmalestripper.com/" target="_blank" rel="noopener">Tony Starr male stripper website</a>.</p>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/tony-starr-jacksonville.png" alt="Tony Starr, male stripper in Jacksonville, FL" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">Jacksonville, FL</div>
-              <h3 class="dancer-name">Tony Starr</h3>
-              <a class="dancer-phone mb-3" href="tel:+13213457792">(321) 345-7792</a>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="tel:+13213457792">Call</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://tonystarrmalestripper.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
-        </div>
+      <div class="copy mb-4">
+        <div class="eyebrow mb-2">Any Reason to Celebrate</div>
+        <h2>Male Strippers for Every Occasion</h2>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-lg"><div class="occasion"><h3>Bachelorette Parties</h3></div></div>
+        <div class="col-6 col-lg"><div class="occasion"><h3>Birthday Parties</h3></div></div>
+        <div class="col-6 col-lg"><div class="occasion"><h3>Divorce Parties</h3></div></div>
+        <div class="col-6 col-lg"><div class="occasion"><h3>Girls' Night In</h3></div></div>
+        <div class="col-12 col-lg"><div class="occasion"><h3>Any Excuse</h3></div></div>
+      </div>
+      <div class="copy mt-4">
+        <p>Bachelorettes fill most of the calendar, but a 30th, a fresh start after a divorce or just a rowdy night in with friends all count. If your group has never booked one before, that's normal. Most first-timers aren't sure how it works, so call and ask anything. You'll be talking to the performer himself, not a call center reading from a script. You can see other dancers on the <a href="index.html">male stripper homepage</a>.</p>
       </div>
     </div>
   </section>
 
-  <!-- MIAMI -->
-  <section class="city-section" id="miami-fl">
+  <section class="cta-band">
     <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>Miami Male Stripper</h2>
-          <p><a href="https://www.malestrippermiami.com/" target="_blank" rel="noopener">Travis</a> performs ladies-only private events throughout South Florida. Groups staying in Miami Beach, Brickell or Wynwood can book him for a condo or rental, and he also covers Fort Lauderdale, Boca Raton and West Palm Beach.</p>
-          <p>Miami is one of the busiest bachelorette markets in the country, so weekend dates fill early. Call <a href="tel:+17862689699">(786) 268-9699</a> or book through <a href="https://www.malestrippermiami.com/" target="_blank" rel="noopener">Male Stripper Miami</a>.</p>
+      <div class="row g-3 align-items-center">
+        <div class="col-lg-8">
+          <div class="eyebrow mb-1">Weekends Fill Fast</div>
+          <h2>Hire a Male Stripper for Your Party</h2>
         </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/travis-miami.png" alt="Travis, male stripper in Miami, FL" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">Miami, FL</div>
-              <h3 class="dancer-name">Travis</h3>
-              <a class="dancer-phone mb-3" href="tel:+17862689699">(786) 268-9699</a>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="tel:+17862689699">Call</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://www.malestrippermiami.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-gold btn-lg" href="tel:+18436088007">Call (843) 608-8007</a>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- NEW ORLEANS -->
-  <section class="city-section" id="new-orleans-la">
-    <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>New Orleans Male Stripper</h2>
-          <p><a href="https://www.beastmode504.com/" target="_blank" rel="noopener">Beast Mode</a> is a New Orleans entertainer serving the French Quarter, the Marigny, the Garden District, Metairie and the rest of the greater NOLA area. He fits a private show around a Bourbon Street night or a slower day in a Garden District rental.</p>
-          <p>Bookings are handled online rather than by phone. Use the <a href="https://www.beastmode504.com/contact" target="_blank" rel="noopener">Beast Mode booking form</a> or browse the <a href="https://www.beastmode504.com/" target="_blank" rel="noopener">New Orleans male stripper site</a> first.</p>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/beast-mode-new-orleans.png" alt="Beast Mode, male stripper in New Orleans, LA" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">New Orleans, LA</div>
-              <h3 class="dancer-name">Beast Mode</h3>
-              <span class="dancer-phone mb-3">Book through website</span>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="https://www.beastmode504.com/contact" target="_blank" rel="noopener">Book</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://www.beastmode504.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BUFFALO -->
-  <section class="city-section" id="buffalo-ny">
-    <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>Buffalo Male Stripper</h2>
-          <p><a href="https://baileyexoticdancer.com/" target="_blank" rel="noopener">Bailey</a> is an independent exotic dancer in Buffalo, New York, booking bachelorettes, birthdays and private house parties across Western New York — Elmwood Village, Amherst, Cheektowaga, Orchard Park and out toward Niagara Falls.</p>
-          <p>House parties are his main format, which suits Buffalo groups celebrating at home. Call <a href="tel:+17164729712">(716) 472-9712</a> or see the <a href="https://baileyexoticdancer.com/" target="_blank" rel="noopener">Buffalo exotic dancer site</a>.</p>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/bailey-buffalo.png" alt="Bailey, male stripper in Buffalo, NY" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">Buffalo, NY</div>
-              <h3 class="dancer-name">Bailey</h3>
-              <a class="dancer-phone mb-3" href="tel:+17164729712">(716) 472-9712</a>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="tel:+17164729712">Call</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://baileyexoticdancer.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TORONTO -->
-  <section class="city-section" id="toronto-on">
-    <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>Toronto Male Stripper</h2>
-          <p><a href="https://hardbodydancer.com/" target="_blank" rel="noopener">Hard Body Dancer</a> is Miguel, a Toronto entertainer performing across the GTA and Southern Ontario. He books downtown condos, Airbnbs and party buses, and travels to Mississauga, Oakville, Vaughan and out to cottage country for weekend parties.</p>
-          <p>Ontario cottage bachelorettes are a big part of his calendar in summer, so book early for those dates. Call <a href="tel:+16475208199">(647) 520-8199</a> or visit the <a href="https://hardbodydancer.com/" target="_blank" rel="noopener">Toronto male stripper site</a>.</p>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/hard-body-dancer-toronto.png" alt="Hard Body Dancer Miguel, male stripper in Toronto, ON" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">Toronto, ON</div>
-              <h3 class="dancer-name">Hard Body Dancer</h3>
-              <a class="dancer-phone mb-3" href="tel:+16475208199">(647) 520-8199</a>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="tel:+16475208199">Call</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://hardbodydancer.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!--
-  ===== TEMPLATE: ADD A NEW CITY =====
-  Copy this whole <section>, paste it above this comment, then:
-  1. Set id="city-st" (e.g. id="nashville-tn") and add a matching link in .city-jump, the intro paragraph, the footer and the JSON-LD list.
-  2. H2 = "[City] Male Stripper" (or "Male Strippers in [City]" if the city has more than one dancer).
-  3. Write two short paragraphs naming the neighborhoods and nearby towns he covers. Link his site 2x with different anchors.
-
-  <section class="city-section" id="city-st">
-    <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-8 city-copy">
-          <h2>City Male Stripper</h2>
-          <p><a href="https://example.com/" target="_blank" rel="noopener">Dancer Name</a> is ...</p>
-          <p>Call <a href="tel:+10000000000">(000) 000-0000</a> or visit the <a href="https://example.com/" target="_blank" rel="noopener">City male stripper site</a>.</p>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="dancer-card">
-            <div class="photo-slot"><img src="/images/dancer-city.png" alt="Dancer Name, male stripper in City, ST" width="300" height="300" loading="lazy" onerror="this.remove()"></div>
-            <div class="dancer-body">
-              <div class="dancer-loc">City, ST</div>
-              <h3 class="dancer-name">Dancer Name</h3>
-              <a class="dancer-phone mb-3" href="tel:+10000000000">(000) 000-0000</a>
-              <div class="d-flex gap-2">
-                <a class="btn btn-gold btn-sm flex-fill" href="tel:+10000000000">Call</a>
-                <a class="btn btn-outline-gold btn-sm flex-fill" href="https://example.com/" target="_blank" rel="noopener">Website</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  -->
 
 </main>
 
-<section class="info-band py-5">
-  <div class="container">
-    <div class="row g-4">
-      <div class="col-md-4">
-        <h3>Book Direct</h3>
-        <p>Every dancer listed takes his own calls. You talk to the performer, not a dispatcher.</p>
-      </div>
-      <div class="col-md-4">
-        <h3>Local, Not National</h3>
-        <p>Agencies cover every zip code on paper. The guys here live and work in the cities they're listed under.</p>
-      </div>
-      <div class="col-md-4">
-        <h3>Confirm the Details</h3>
-        <p>Rates, deposits and travel fees are set by each dancer. Confirm everything when you call.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <footer class="py-4">
-  <div class="container">
-    <div class="footer-cities mb-3">
-      <a href="#boston-ma">Boston</a>
-      <a href="#charleston-sc">Charleston</a>
-      <a href="#jacksonville-fl">Jacksonville</a>
-      <a href="#miami-fl">Miami</a>
-      <a href="#new-orleans-la">New Orleans</a>
-      <a href="#buffalo-ny">Buffalo</a>
-      <a href="#toronto-on">Toronto</a>
-    </div>
-    <div class="d-flex flex-column flex-md-row justify-content-between gap-2">
-      <span>&copy; 2026 MaleStripper.net — Male Stripper</span>
-      <span><a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></span>
-    </div>
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <span>&copy; 2026 MaleStripper.net — King Street Charleston, SC</span>
+    <span><a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></span>
   </div>
 </footer>
 
