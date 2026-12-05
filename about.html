@@ -3,65 +3,106 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About | Independent Male Stripper Directory | MaleStripper.net</title>
-<meta name="description" content="About MaleStripper.net, an independent directory of male strippers for hire. Book direct with the dancer, no agency.">
+<title>About | Male Stripper Directory | MaleStripper.net</title>
+<meta name="description" content="About MaleStripper.net, an directory of male strippers for hire. Book direct with the dancer, no agency.">
 <link rel="canonical" href="https://malestripper.net/about.html">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#2b0c3a">
 <style>
-  :root { --ink:#0f0f12; --panel:#18181d; --line:#2a2a31; --gold:#d4a24c; --text:#e9e7e2; --muted:#a3a09a; }
-  body { background:var(--ink); color:var(--text); font-family:'Inter',sans-serif; }
-  h1,h2,h3,.navbar-brand { font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:.5px; }
-  a { color:var(--gold); }
-  .navbar { background:#0a0a0c; border-bottom:1px solid var(--line); }
-  .navbar-brand { color:var(--text)!important; font-weight:700; }
-  .navbar-brand span { color:var(--gold); }
-  .nav-link { color:var(--muted)!important; } .nav-link:hover,.nav-link.active { color:var(--gold)!important; }
-  .hero { padding:72px 0 48px; border-bottom:1px solid var(--line); background:radial-gradient(ellipse at top, #22201a 0%, var(--ink) 70%); }
-  .hero h1 { font-size:clamp(2rem,5vw,3.4rem); font-weight:700; }
-  .hero p { color:var(--muted); max-width:680px; font-size:1.1rem; }
-  .city-jump a { display:inline-block; margin:4px; padding:6px 14px; border:1px solid var(--line); border-radius:50px; color:var(--text); text-decoration:none; font-size:.9rem; }
-  .city-jump a:hover { border-color:var(--gold); color:var(--gold); }
-  .section-title { font-size:1.8rem; margin-bottom:6px; }
-  .section-sub { color:var(--muted); margin-bottom:32px; }
-  .dancer-card { background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; height:100%; display:flex; flex-direction:column; }
-  .dancer-card:hover { border-color:var(--gold); }
-  .photo-slot { aspect-ratio:4/5; background:#222228 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="%23444"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5C21 16.5 17 14 12 14z"/></svg>') center/80px no-repeat; }
-  .photo-slot img { width:100%; height:100%; object-fit:cover; display:block; }
-  .dancer-body { padding:18px; flex:1; display:flex; flex-direction:column; }
-  .dancer-loc { color:var(--gold); font-size:.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; }
-  .dancer-name { font-size:1.35rem; margin:4px 0 8px; }
-  .dancer-body p { color:var(--muted); font-size:.95rem; flex:1; }
-  .dancer-phone { font-size:1.1rem; font-weight:600; color:var(--text); text-decoration:none; }
-  .btn-gold { background:var(--gold); color:#111; font-weight:600; border:none; }
-  .btn-gold:hover { background:#e6b765; color:#111; }
-  .btn-outline-gold { border:1px solid var(--gold); color:var(--gold); font-weight:600; }
-  .btn-outline-gold:hover { background:var(--gold); color:#111; }
-  .info-band { background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-  .info-band h3 { font-size:1.15rem; color:var(--gold); }
-  .info-band p { color:var(--muted); margin:0; }
-  footer { border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
-  footer a { color:var(--muted); }
-  .page-hero { padding:64px 0 32px; border-bottom:1px solid var(--line); }
-  .page-hero h1 { font-size:clamp(2rem,4.5vw,3rem); }
-  .page-hero p, .copy p, .copy li { color:var(--muted); font-size:1.05rem; }
-  .copy h2 { font-size:1.5rem; margin-top:32px; }
-  .call-list a { color:var(--text); text-decoration:none; }
-  .call-list li { padding:12px 0; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
-  .call-list .loc { color:var(--gold); font-size:.85rem; text-transform:uppercase; letter-spacing:1px; }
+  :root{--grape:#2b0c3a;--plum:#3d1552;--gum:#ff5fa2;--butter:#ffe66d;--lilac:#c9a7ff;--blush:#fff3f8;--soft:#e3cfe9;--font:'Bricolage Grotesque',system-ui,sans-serif}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--grape);color:var(--blush);font-family:var(--font);font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
+  a{color:var(--gum)} a:hover{color:var(--butter)}
+  :focus-visible{outline:3px solid var(--butter);outline-offset:3px;border-radius:6px}
+  h1,h2,h3{font-family:var(--font);font-variation-settings:"opsz" 96;letter-spacing:-.02em;line-height:.95}
+  p{max-width:62ch}
+
+  .topbar{position:sticky;top:0;z-index:50;background:rgba(43,12,58,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .wordmark{font-weight:800;font-size:1.25rem;color:var(--blush);text-decoration:none;letter-spacing:-.03em}
+  .wordmark:hover{color:var(--blush)} .wordmark b{color:var(--gum);font-weight:800}
+  .topbar .nav-link{color:var(--soft);font-weight:500} .topbar .nav-link:hover,.topbar .nav-link.active{color:var(--blush)}
+  .navbar-toggler{border-color:rgba(255,255,255,.25)}
+
+  .btn-gum{background:var(--gum);color:var(--grape);font-weight:700;border:0;border-radius:999px;padding:.6rem 1.2rem;box-shadow:0 4px 0 #b8306f}
+  .btn-gum:hover{background:#ff7bb3;color:var(--grape)}
+  .btn-gum:active{transform:translateY(2px);box-shadow:0 2px 0 #b8306f}
+  .btn-ghost{border:2px solid var(--blush);color:var(--blush);font-weight:700;border-radius:999px;padding:.5rem 1.1rem;background:transparent}
+  .btn-ghost:hover{background:var(--blush);color:var(--grape)}
+  .btn-sm-pill{padding:.45rem 1rem;font-size:.95rem}
+
+  .hero{padding:64px 0 40px}
+  .hero h1{font-size:clamp(3rem,10vw,7rem);font-weight:800;font-variation-settings:"opsz" 96,"wdth" 75;margin:0}
+  .hero p{color:var(--soft);font-size:1.2rem;margin-top:1.25rem}
+  .city-jump{display:flex;flex-wrap:wrap;gap:10px}
+  .city-jump a{padding:.45rem 1rem;border:2px solid var(--lilac);border-radius:999px;color:var(--blush);text-decoration:none;font-weight:600;font-size:.95rem}
+  .city-jump a:hover{background:var(--lilac);color:var(--grape)}
+
+  .intro{padding:24px 0 56px}
+  .intro p{color:var(--soft);font-size:1.1rem;max-width:70ch}
+
+  .city-section{padding:56px 0;scroll-margin-top:80px;border-top:2px solid rgba(255,255,255,.1)}
+  .city-section h2{font-size:clamp(2.2rem,5vw,3.25rem);font-weight:800;margin-bottom:1.1rem}
+  .city-copy p{color:var(--soft)}
+
+  .dancer-card{background:var(--plum);border-radius:32px;overflow:hidden;height:100%;display:flex;flex-direction:column;padding:16px}
+  .photo-slot{aspect-ratio:1/1;width:100%;border-radius:22px;overflow:hidden;background:#4a1d63 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="%23c9a7ff"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5C21 16.5 17 14 12 14z"/></svg>') center/70px no-repeat}
+  .photo-slot img{width:100%;height:100%;object-fit:cover;display:block}
+  .dancer-body{padding:16px 6px 4px;flex:1;display:flex;flex-direction:column}
+  .dancer-loc{display:inline-block;align-self:flex-start;background:var(--butter);color:var(--grape);font-weight:700;font-size:.85rem;padding:.25rem .7rem;border-radius:999px;transform:rotate(-2deg)}
+  .dancer-name{font-size:1.75rem;font-weight:800;margin:12px 0 6px}
+  .dancer-phone{font-size:1.1rem;font-weight:600;color:var(--soft);text-decoration:none}
+  .dancer-phone:hover{color:var(--blush)}
+
+  .info-band{padding:72px 0}
+  .info-band .tile{border-radius:32px;padding:28px;height:100%;color:var(--grape)}
+  .info-band .t1{background:var(--butter)} .info-band .t2{background:var(--lilac)} .info-band .t3{background:var(--blush)}
+  .info-band h3{font-size:1.9rem;font-weight:800;font-variation-settings:"opsz" 96,"wdth" 75;margin:0 0 .6rem}
+  .info-band p{margin:0}
+
+  footer{padding:40px 0 60px;color:var(--soft);font-size:.95rem;border-top:2px solid rgba(255,255,255,.1)}
+  footer a{color:var(--soft);margin-right:18px}
+  .footer-cities a{white-space:nowrap}
+
+  @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+<style>
+  .page-hero{padding:64px 0 24px}
+  .page-hero h1{font-size:clamp(2.3rem,10vw,6rem);overflow-wrap:anywhere;font-weight:800;font-variation-settings:"opsz" 96,"wdth" 75;margin:0}
+  .page-hero p{color:var(--soft);font-size:1.2rem;margin-top:1.25rem}
+  .copy-wrap{padding:16px 0 80px}
+  .lead-copy{color:var(--soft);font-size:1.15rem;max-width:62ch;margin-bottom:40px}
+  .note{border-radius:32px;padding:clamp(26px,4vw,40px);height:100%;color:var(--grape)}
+  .note h2{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:800;font-variation-settings:"opsz" 96,"wdth" 75;margin:0 0 .8rem}
+  .note p,.note li{margin:0;font-size:1.08rem}
+  .note ul{margin:0;padding-left:1.1rem}
+  .note li{margin-bottom:.4rem}
+  .note a{color:var(--grape);font-weight:700}
+  .note a:hover{color:#7a1f4c}
+  .n1{background:var(--butter);transform:rotate(-1deg)}
+  .n2{background:var(--lilac);transform:rotate(1deg)}
+  .n3{background:var(--blush);transform:rotate(1deg)}
+  .n4{background:var(--gum);transform:rotate(-1deg)}
+  .cta-row{margin-top:48px}
+  .btn-lg.btn-gum{padding:.85rem 1.6rem}
 </style>
 </head>
 <body>
 
-<nav class="navbar navbar-expand-md navbar-dark">
+<nav class="navbar navbar-expand-md navbar-dark topbar">
   <div class="container">
-    <a class="navbar-brand" href="index.html">Male<span>Stripper</span>.net</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <a class="wordmark" href="index.html">malestripper<b>.net</b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Directory</a></li>
-        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+      <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+        <li class="nav-item"><a class="nav-link" href="index.html#show">The show</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#costume">Costumes</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-md-2"><a class="btn btn-gum btn-sm-pill" href="tel:+18432142049">(843) 214-2049</a></li>
       </ul>
     </div>
   </div>
@@ -70,39 +111,55 @@
 <header class="page-hero">
   <div class="container">
     <h1>About MaleStripper.net</h1>
-    <p>An independent directory of male strippers for hire across the US and Canada.</p>
+    <p>An directory of male strippers for hire across the US and Canada.</p>
   </div>
 </header>
 
-<main class="py-5 copy">
-  <div class="container" style="max-width:820px">
-    <p>MaleStripper.net lists independent male dancers who book their own shows. Each listing has the dancer's city, a photo, his website and his booking number. You pick the dancer, you call him, you set up the party.</p>
+<main class="copy-wrap">
+  <div class="container">
+    <p class="lead-copy">MaleStripper.net lists male dancers who book their own shows. Each listing has the dancer's city, a photo, his website and his booking number. You pick the dancer, you call him, you set up the party.</p>
 
-    <h2>Why Independent</h2>
-    <p>When you hire a male stripper through an agency, you often don't know who shows up. Independent dancers are the person in the photos, answer their own phone and set their own rates. That's who this directory is for.</p>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="note n1">
+          <h2>Why Us</h2>
+          <p>When you hire a male stripper through an agency, you often don't know who shows up. Dancers are the person in the photos, answer their own phone and set their own rates. That's who this directory is for.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="note n2">
+          <h2>What We Don't Do</h2>
+          <ul>
+            <li>We don't take bookings or payments.</li>
+            <li>We don't set prices or schedule shows.</li>
+            <li>We aren't an agency and don't employ any dancer listed.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="note n3">
+          <h2>Before You Book</h2>
+          <p>Rates, deposits, travel fees and show rules are set by each dancer. Confirm the date, address, show length and payment with him directly. All events are for guests 18 and older.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="note n4">
+          <h2>Dancers: Get Listed</h2>
+          <p>Male entertainers with a working website and booking number can request a listing on the <a href="contact.html">contact page</a>.</p>
+        </div>
+      </div>
+    </div>
 
-    <h2>What We Don't Do</h2>
-    <ul>
-      <li>We don't take bookings or payments.</li>
-      <li>We don't set prices or schedule shows.</li>
-      <li>We aren't an agency and don't employ any dancer listed.</li>
-    </ul>
-
-    <h2>Before You Book</h2>
-    <p>Rates, deposits, travel fees and show rules are set by each dancer. Confirm the date, address, show length and payment with him directly. All events are for guests 18 and older.</p>
-
-    <h2>Dancers: Get Listed</h2>
-    <p>Independent male entertainers with a working website and booking number can request a listing on the <a href="contact.html">contact page</a>.</p>
-
-    <a class="btn btn-gold mt-4" href="index.html">Find a Male Stripper Near You</a>
+    <div class="cta-row">
+      <a class="btn btn-gum btn-lg" href="independent-adult-performers.html">Find a Male Stripper Near You</a>
+    </div>
   </div>
 </main>
 
-
-<footer class="py-4">
-  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
-    <span>&copy; 2026 MaleStripper.net — Independent male stripper directory. Not an agency.</span>
-    <span><a href="index.html">Directory</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></span>
+<footer>
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+    <span>&copy; 2026 MaleStripper.net, Male stripper directory. Not an agency.</span>
+    <span><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="independent-adult-performers.html">Performers</a></span>
   </div>
 </footer>
 
